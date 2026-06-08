@@ -1,0 +1,6 @@
+{
+  "name": "FVS Digital Advisor",
+  "description": "Plataforma premium de área de membros com controle de acesso visual por efeito neon, autenticação Google OAuth e validação de CPF para controle de licenciamento de marketing e inteligência artificial.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
